@@ -71,7 +71,13 @@ I'm particularly interested in:
 | Nmap |Vulnerability scanning| [Nmap lab](https://github.com/missly55/openvas-lab/tree/main) |
 | MyDFIR  | Email investigation and reporting | [Email investigations](https://github.com/missly55/mydfir-email-investigations/tree/main) |
 
+
+
+
 <!--
+MyDFIR SOC Simulator	Security alert investigation and reporting
+
+
 | Skills                                        | Associated Project         |
 |-----------------------------------------------|----------------------------|
 | GoPhish Set-Up, Understanding of Phishing Attacks | <a href="https://github.com/missly55/Phishing-Simulation/tree/main"> GoPhish Training Simulation | 
