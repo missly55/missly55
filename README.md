@@ -133,4 +133,5 @@ MyDFIR SOC Simulator	Security alert investigation and reporting
 ## Projects
 - GoPhish Training Simulation
 - LetsDefend Practice Alerts
+- Email Investigations
 
