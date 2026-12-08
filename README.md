@@ -69,9 +69,9 @@ I'm particularly interested in:
 | GoPhish   | Phishing simulation basics | [GoPhish project](https://github.com/missly55/Phishing-Simulation/tree/main) |
 | LetsDefend   | SOC alert triage | [LetsDefend labs](https://github.com/missly55/letsdefend-soc-analyst-practice) |
 | Nmap |Vulnerability scanning| [Nmap lab](https://github.com/missly55/openvas-lab/tree/main) |
-| MyDFIR  | Email investigation and reporting | [Email investigations](https://github.com/missly55/mydfir-email-investigations/tree/main) |
-
-
+| MyDFIR  | Email investigation and reporting | [Email investigations 1](https://github.com/missly55/mydfir-email-investigations/tree/main) |
+| MyDFIR  | Email investigation | [Email investigations 2](https://github.com/missly55/Email-14/tree/main)
+   
 
 
 <!--
