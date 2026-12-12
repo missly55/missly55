@@ -38,9 +38,6 @@ IT Support / Security Operations
 
 My goal is to bring value to a team by helping detect and respond to threats — while continuing to grow into a security-focused career path.
 
--->
-## 👋 Hi there , I'm Lynell
-<a href="https://linkedin.com/in/lynell-julius/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 
 I'm an aspiring Cybersecurity Analyst with a B.S. in Information Technology and CompTIA CySA+, Security+, and Network+ certifications.
@@ -50,14 +47,26 @@ My cybersecurity experience comes from structured hands-on training and security
 ## My Career Objective:
 
 I'm actively seeking an entry-level opportunity where I can apply my cybersecurity training in a professional environment, contribute to security monitoring and investigations, and continue developing into a security operations professional.
+-->
+## 👋 Hi there , I'm Lynell
+<a href="https://linkedin.com/in/lynell-julius/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+I'm an aspiring Cybersecurity Analyst with a B.S. in Information Technology and CompTIA CySA+, Security+, and Network+ certifications.
+
+My cybersecurity experience comes from structured hands-on training, security labs, and simulated investigations through LetsDefend, MyDFIR, and Correlation One. I've practiced analyzing phishing emails, reviewing email headers and suspicious indicators, investigating security alerts, and documenting findings.
+
+I'm continuing to develop my blue-team investigation skills through additional SOC training and hands-on security projects.
+
+## My Career Objective:
+
+I'm actively seeking my first professional opportunity in cybersecurity, where I can apply my education, certifications, and hands-on training while developing my skills in security operations and incident investigation.
 
 I'm particularly interested in:
 
 - SOC Analyst / Tier 1 SOC Analyst
 - Cybersecurity Analyst
+- MDR Analyst
 - Security Operations Analyst
-- Security Operations Associate
-- Information Security
 
 
 ## Hands-on Training/lab Skills
