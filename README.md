@@ -80,7 +80,7 @@ I'm particularly interested in:
 | Nmap |Vulnerability scanning| [Nmap lab](https://github.com/missly55/openvas-lab/tree/main) |
 | MyDFIR  | Email Investigation and Documentation | [Email investigations 1](https://github.com/missly55/mydfir-email-investigations/tree/main) |
 | MyDFIR  | Email Investigation and Documentation| [Email investigations 2](https://github.com/missly55/Email-14/tree/main)
-| MyDFIR  | Email Investigation and Documentation| [Email investigations 3]()
+| MyDFIR  | Email Investigation and Documentation| [Email investigations 3](https://github.com/missly55/Email-Investigations/tree/main)
    
 
 
