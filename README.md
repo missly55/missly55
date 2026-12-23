@@ -42,7 +42,7 @@ My goal is to bring value to a team by helping detect and respond to threats —
 
 I'm an aspiring Cybersecurity Analyst with a B.S. in Information Technology and CompTIA CySA+, Security+, and Network+ certifications.
 
-My cybersecurity experience comes from structured hands-on training and security labs, including LetsDefend and Correlation One. I'm currently continuing to develop my blue-team investigation skills through additional SOC training and simulated investigations.
+My cybersecurity experience comes from structured hands-on training and security labs, including Let'sDefend and Correlation One. I'm currently continuing to develop my blue-team investigation skills through additional SOC training and simulated investigations.
 
 ## My Career Objective:
 
