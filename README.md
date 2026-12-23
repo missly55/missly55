@@ -68,9 +68,6 @@ I'm particularly interested in:
 - MDR Analyst
 - Security Operations Analyst
 
-
-## Hands-on Training/lab Skills
-
 <!-- [Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]] -->
    
 ## Hands-on Training/Lab Skills
