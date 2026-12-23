@@ -87,16 +87,6 @@ The following investigations were completed as part of my cybersecurity learning
 - **Email #13 – Shure Media YouTube Collaboration:** [View Investigation](https://github.com/missly55/mydfir-email-investigations/tree/main)
 - **Email #14 – Account Verification Email:** [View Investigation](https://github.com/missly55/Email-14/tree/main)
 
-## Tools and Technologies
-
-- VirusTotal
-- URLScan.io
-- WHOIS
-- Nmap
-- Microsoft Defender XDR training environment
-- Let'sDefend
-- MyDFIR Forge
-
 
 
 
