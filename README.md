@@ -81,7 +81,7 @@ I'm particularly interested in:
 
 ## MyDFIR Forge – Email Security Investigations
 
-The following investigations were completed as part of my cybersecurity learning through MyDFIR Forge.
+The following email investigations were completed as part of my cybersecurity learning through MyDFIR Forge.
 
 - **Email #12 – MythicPicnic Event Invitation:** [View Investigation](https://github.com/missly55/Email-Investigations/tree/main)
 - **Email #13 – Shure Media YouTube Collaboration:** [View Investigation](https://github.com/missly55/mydfir-email-investigations/tree/main)
