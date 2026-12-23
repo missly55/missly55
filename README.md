@@ -16,44 +16,12 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-
-
-
-<!--
-[Brief Introduction - Remove this afterwards]  
-
-I’m an aspiring Cybersecurity Analyst with a B.S. in Information Technology, CompTIA certifications (CySA+, Security+, Network+), and hands-on training through platforms like LetsDefend.io and Correlation One.
-
-I'm passionate about protecting systems and networks from real-world threats. I document my progress and hands-on blue team experience here — from phishing investigations to malware triage.
-
-## Objective. -->
-
-<!-- [Provide Objective - Remove this afterwards]] -->
-<!--
-With a strong academic foundation and recent cybersecurity training, I'm actively seeking entry-level opportunities in:
-
-SOC Analyst (Tier 1)
-Cybersecurity Trainee
-IT Support / Security Operations
-
-My goal is to bring value to a team by helping detect and respond to threats — while continuing to grow into a security-focused career path.
-
-
-
-I'm an aspiring Cybersecurity Analyst with a B.S. in Information Technology and CompTIA CySA+, Security+, and Network+ certifications.
-
-My cybersecurity experience comes from structured hands-on training and security labs, including Let'sDefend and Correlation One. I'm currently continuing to develop my blue-team investigation skills through additional SOC training and simulated investigations.
-
-## My Career Objective:
-
-I'm actively seeking an entry-level opportunity where I can apply my cybersecurity training in a professional environment, contribute to security monitoring and investigations, and continue developing into a security operations professional.
--->
 ## 👋 Hi there , I'm Lynell
 <a href="https://linkedin.com/in/lynell-julius/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 I'm an aspiring Cybersecurity Analyst with a B.S. in Information Technology and CompTIA CySA+, Security+, and Network+ certifications.
 
-My cybersecurity experience comes from structured hands-on training, security labs, and simulated investigations through LetsDefend, MyDFIR, and Correlation One. I've practiced analyzing phishing emails, reviewing email headers and suspicious indicators, investigating security alerts, and documenting findings.
+My cybersecurity experience comes from structured hands-on training, security labs, and simulated investigations through Let'sDefend, MyDFIR, and Correlation One. I've practiced analyzing phishing emails, reviewing email headers and suspicious indicators, investigating security alerts in training environments, and documenting findings.
 
 I'm continuing to develop my blue-team investigation skills through additional SOC training and hands-on security projects.
 
@@ -68,14 +36,13 @@ I'm particularly interested in:
 - MDR Analyst
 - Security Operations Analyst
 
-<!-- [Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]] -->
    
-## Hands-on Training/Lab Skills
+## Hands-on Training and Lab Experience
 
 | Skill / Tool | What I Practiced | Project / Evidence |
 |---|---|---|
 | GoPhish   | Phishing simulation basics | [GoPhish project](https://github.com/missly55/Phishing-Simulation/tree/main) |
-| LetsDefend   | SOC alert triage | [LetsDefend labs](https://github.com/missly55/letsdefend-soc-analyst-practice) |
+| Let'sDefend   | SOC alert triage | [Let'sDefend labs](https://github.com/missly55/letsdefend-soc-analyst-practice) |
 | Nmap | Network scanning and identifying services in a virtual lab environment. | [Nmap and Vulnerability Scanning Lab](https://github.com/missly55/openvas-lab/tree/main) |
 | MyDFIR Forge | Email header analysis, sender verification, URL and domain research, and investigation documentation. | See Email Security Investigations below. |
 
