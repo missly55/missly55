@@ -72,17 +72,17 @@ I'm particularly interested in:
 ## Hands-on Training/lab Skills
 
 <!-- [Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]] -->
+   
+## Hands-on Training/Lab Skills
 
-|Skill / Tool                  | What I practiced                                                 | Project / Evidence     |
-|----------------------------- |------------------------------------------------------------------|------------------------|
+| Skill / Tool | What I Practiced | Project / Evidence |
+|---|---|---|
 | GoPhish   | Phishing simulation basics | [GoPhish project](https://github.com/missly55/Phishing-Simulation/tree/main) |
 | LetsDefend   | SOC alert triage | [LetsDefend labs](https://github.com/missly55/letsdefend-soc-analyst-practice) |
-| Nmap |Vulnerability scanning| [Nmap lab](https://github.com/missly55/openvas-lab/tree/main) |
-| MyDFIR  | Email Investigation and Documentation | [Email investigations 1](https://github.com/missly55/mydfir-email-investigations/tree/main) |
-| MyDFIR  | Email Investigation and Documentation| [Email investigations 2](https://github.com/missly55/Email-14/tree/main)
-| MyDFIR  | Email Investigation and Documentation| [Email investigations 3](https://github.com/missly55/Email-Investigations/tree/main)
-   
-
+| Nmap | Network scanning and identifying services in a virtual lab environment. | [Nmap and Vulnerability Scanning Lab](https://github.com/missly55/openvas-lab/tree/main) |
+| MyDFIR Forge | Reviewing suspicious email headers, sender information, URLs, domains, and documenting investigation findings. | [Shure Media Collaboration Investigation](https://github.com/missly55/mydfir-email-investigations/tree/main) |
+| MyDFIR Forge | Reviewing an account-verification email, suspicious URLs, and security-tool results. | [Account Verification Investigation](https://github.com/missly55/Email-14/tree/main) |
+| MyDFIR Forge | Practicing email investigation and documenting findings from another suspicious email. | [Additional Email Investigation](https://github.com/missly55/Email-Investigations/tree/main) |
 
 <!--
 MyDFIR SOC Simulator	Security alert investigation and reporting
